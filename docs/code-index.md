@@ -4,8 +4,8 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 4 ملفاً · 326 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: repomap.py 146 · unpack-zip.yml 79 · README.md 60 · repomap.yml 41
+> 4 ملفاً · 331 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: repomap.py 151 · unpack-zip.yml 79 · README.md 60 · repomap.yml 41
 
 ### ./
 - README.md (60)
@@ -13,5 +13,5 @@
 - repomap.yml (41)
 - unpack-zip.yml (79)
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
